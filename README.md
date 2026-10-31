@@ -20,13 +20,14 @@ Hi there, I am a full-stack developer with a strong focus on backend development
 
 ## 🛠 Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,ts,tailwindcss,nodejs,nestjs,postgresql,mongodb,supabase,prisma,redis,socketio,docker,vercel,git,github)](https://skillicons.dev) 
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,ts,tailwindcss,react,nextjs,expressjs,nodejs,nestjs,postgresql,mongodb,supabase,prisma,redis,docker,vercel,postman,sentry,azure,aws,git,github)](https://skillicons.dev) 
 <p align="left">
 <img src="https://img.shields.io/badge/REST_API-000000?style=for-the-badge&logo=fastapi&logoColor=white" /> 
 <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens" />
 <img src="https://img.shields.io/badge/NextAuth-000000?style=for-the-badge&logo=auth0" /> 
 <img src="https://img.shields.io/badge/Clerk-000000?style=for-the-badge&logo=clerk" />
 <img src="https://img.shields.io/badge/Zustand-000000?style=for-the-badge" /> 
+<img src="https://img.shields.io/badge/Jest-000000?logo=jest" />
 </p>
 
 
