@@ -22,6 +22,19 @@ Full-stack developer with a strong focus on backend development__building scalab
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,cs,tailwindcss,react,nextjs,svelte,expressjs,nodejs,nestjs,dotnet,postgresql,mongodb,supabase,prisma,redis,docker,vercel,postman,sentry,azure,aws,git,github)](https://skillicons.dev) 
 
+
+## 🔥
+
+![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
+
+## 📈
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true)
+
+## 📊
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
+
 ## 🌐
 
 <p align="left"> 
