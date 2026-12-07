@@ -25,15 +25,15 @@ Full-stack developer with a strong focus on backend development__building scalab
 
 ## 🔥
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=MinHtetTharUTYCC&theme=tokyonight&hide_border=true)
 
 ## 📈
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MinHtetTharUTYCC&theme=tokyo-night&hide_border=true)
 
 ## 📊
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MinHtetTharUTYCC&show_icons=true&theme=tokyonight&hide_border=true)
 
 ## 🌐
 
