@@ -15,12 +15,12 @@ Here are some ideas to get you started:
 
 ## 🙋‍♂️
 
-Hi there, I am a full-stack developer with a strong focus on backend development. I enjoy building scalable APIs, designing databases, and turning real-world ideas into reliable web applications using modern  technologies.
+Full-stack developer with a strong focus on backend development__building scalable APIs, designing databases, and turning real-world ideas into reliable applications using modern technologies.
 
 
 ## 💻
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,ts,tailwindcss,react,nextjs,svelte,expressjs,nodejs,nestjs,postgresql,mongodb,supabase,prisma,redis,docker,vercel,postman,sentry,azure,aws,git,github)](https://skillicons.dev) 
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,cs,tailwindcss,react,nextjs,svelte,expressjs,nodejs,nestjs,dotnet,postgresql,mongodb,supabase,prisma,redis,docker,vercel,postman,sentry,azure,aws,git,github)](https://skillicons.dev) 
 
 ## 🌐
 
